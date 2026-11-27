@@ -185,14 +185,34 @@ export const teachingCourses: TeachingCourse[] = [
     titleEs: "Inteligencia Artificial",
     term: "2026/2027",
     status: "current",
-    summary: "Syllabus in preparation.",
-    summaryEs: "Temario en preparación.",
-    overview: "Syllabus in preparation.",
-    overviewEs: "Temario en preparación.",
-    topics: [],
-    topicsEs: [],
+    summary: "An introduction to working with data using NumPy, pandas and Google Colab.",
+    summaryEs: "Introducción al trabajo con datos mediante NumPy, pandas y Google Colab.",
+    overview: "The first session introduces arrays and tables through explained examples. Further material will be added progressively.",
+    overviewEs: "La primera sesión presenta arrays y tablas mediante ejemplos explicados. El resto del material se incorporará progresivamente.",
+    topics: ["NumPy", "pandas", "Google Colab"],
+    topicsEs: ["NumPy", "pandas", "Google Colab"],
     resources: [],
-    sections: []
+    sections: [
+      {
+        id: "ud-01",
+        number: "01",
+        title: "First steps with data",
+        titleEs: "Primeros pasos con datos",
+        description: "NumPy and pandas basics in Google Colab, with visual explanations and worked examples.",
+        descriptionEs: "NumPy y pandas básicos en Google Colab, con explicaciones visuales y ejemplos resueltos.",
+        resources: [
+          {
+            label: "Session 1 notebook · open in Google Colab",
+            labelEs: "Cuaderno de la sesión 1 · para abrir en Google Colab",
+            href: "/teaching/inteligencia-artificial/sesion-1-numpy-pandas.ipynb",
+            kind: "notebook",
+            format: "IPYNB",
+            description: "Download the notebook and upload it to Google Colab.",
+            descriptionEs: "Descarga el cuaderno y súbelo a Google Colab."
+          }
+        ]
+      }
+    ]
   },
   {
     slug: "desarrollo-web-entorno-servidor",
