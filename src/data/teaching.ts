@@ -180,6 +180,21 @@ export interface TeachingCourse {
  */
 export const teachingCourses: TeachingCourse[] = [
   {
+    slug: "inteligencia-artificial",
+    title: "Artificial Intelligence",
+    titleEs: "Inteligencia Artificial",
+    term: "2026/2027",
+    status: "current",
+    summary: "Syllabus in preparation.",
+    summaryEs: "Temario en preparación.",
+    overview: "Syllabus in preparation.",
+    overviewEs: "Temario en preparación.",
+    topics: [],
+    topicsEs: [],
+    resources: [],
+    sections: []
+  },
+  {
     slug: "desarrollo-web-entorno-servidor",
     title: "Server-side web development",
     titleEs: "Desarrollo web en entorno servidor",
