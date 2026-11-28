@@ -43,6 +43,63 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
+    slug: "evaluation-reliability-spatiotemporal-graph-learning",
+    title:
+      "Evaluation reliability in spatio-temporal graph learning: A critical survey of benchmark validity, reference uncertainty, and model selection",
+    authors: ["Marc Semper", "Manuel Curado", "Jose F. Vicent"],
+    year: 2027,
+    onlineDate: "2026-11-27",
+    type: "Journal article",
+    venue: "Computer Science Review",
+    volume: "63",
+    articleNumber: "101101",
+    doi: "10.1016/j.cosrev.2026.101101",
+    status: "Open access",
+    selected: true,
+    abstract:
+      "Benchmark results guide model selection, but their reliability depends on graph construction, reference quality, temporal validation, and deployment conditions. This critical survey examines what comparative evaluations in spatio-temporal graph learning (STGL) justify across forecasting, imputation, uncertainty-aware prediction, and transfer. It connects a source–consequence–response taxonomy to a claim taxonomy and an applicability-aware reporting checklist. A curated 189-record evidence layer documents a marked reporting contrast: graph construction and split protocols are coded in 182 and 162 records, respectively, whereas repeated evaluation and dispersion or statistical evidence appear in 47 and 48. This contrast persists in sensitivity analyses for duplicate records and identified source-linkage uncertainty. Source-based analysis of 24 robustness-screening records and additional comparative studies distinguishes metric variation, scenario-dependent model advantage, and decision stability. A disaggregated assessment of predictive uncertainty separates coverage, calibration, proper scoring, sharpness, and uncertainty in performance metrics. The review turns these findings into a budgeted, dependence-aware comparison protocol and a mathematical summary of whether a validation-selected model remains practically competitive across specified scenarios. The resulting framework connects evaluation design to the strength of the selection claim, while making domain coverage and inferential limits explicit.",
+    metaDescription:
+      "A critical survey of benchmark validity, reference uncertainty and model selection in spatio-temporal graph learning.",
+    metaDescriptionEs:
+      "Revisión crítica de la validez de los benchmarks, la incertidumbre de referencia y la selección de modelos en aprendizaje espaciotemporal con grafos.",
+    plainSummary:
+      "This survey examines how graph construction, reference quality, temporal validation and deployment conditions affect the conclusions that spatio-temporal graph learning benchmarks can support. Its review of 189 records finds substantially more reporting on graph construction and data splits than on repeated evaluation or statistical evidence. It proposes a taxonomy and a dependence-aware comparison protocol to connect the strength of model-selection claims to the evidence available.",
+    plainSummaryEs:
+      "Este estudio analiza cómo la construcción del grafo, la calidad de las referencias, la validación temporal y las condiciones de despliegue condicionan las conclusiones que permiten extraer los benchmarks de aprendizaje espaciotemporal con grafos. La revisión de 189 registros encuentra más información sobre la construcción de grafos y las particiones de datos que sobre evaluaciones repetidas o evidencia estadística. Propone una taxonomía y un protocolo de comparación que tiene en cuenta las dependencias para ajustar las afirmaciones de selección de modelos a la evidencia disponible.",
+    contribution:
+      "A source–consequence–response taxonomy, a claim taxonomy and an applicability-aware reporting checklist, combined with a budgeted, dependence-aware protocol for comparing models across specified scenarios.",
+    contributionEs:
+      "Una taxonomía de fuentes, consecuencias y respuestas; una clasificación de las afirmaciones comparativas; una lista de verificación sensible a la aplicabilidad, y un protocolo de comparación con presupuesto explícito que considera las dependencias entre escenarios.",
+    finding:
+      "Among 189 coded records, graph construction and split protocols are reported in 182 and 162 records, while repeated evaluation and dispersion or statistical evidence appear in 47 and 48. The review finds no explicit ranking-stability evidence in the coded corpus.",
+    findingEs:
+      "De los 189 registros analizados, 182 describen la construcción del grafo y 162 los protocolos de partición, frente a 47 con evaluaciones repetidas y 48 con medidas de dispersión o evidencia estadística. El corpus analizado no presenta evidencia explícita de estabilidad de las clasificaciones de modelos.",
+    topics: [
+      "Spatio-temporal graph learning",
+      "Benchmark validity",
+      "Evaluation reliability",
+      "Reference uncertainty",
+      "Model selection",
+      "Ranking stability"
+    ],
+    models: [
+      "Source–consequence–response taxonomy",
+      "Applicability-aware reporting checklist",
+      "Budgeted, dependence-aware comparison protocol"
+    ],
+    dataSources: [
+      "Curated evidence corpus of 189 records",
+      "24 robustness-screening records",
+      "Comparative studies across forecasting, imputation, uncertainty-aware prediction and transfer"
+    ],
+    relatedSlugs: [
+      "robust-post-training-model-selection",
+      "multi-dataset-training-spatiotemporal",
+      "global-aerosol-optical-depth"
+    ],
+    pdfUrl: "/papers/evaluation-reliability-spatiotemporal-graph-learning.pdf"
+  },
+  {
     slug: "reporting-cadence-hourly-precipitation-extremes",
     title:
       "How reporting cadence shapes hourly precipitation extremes",

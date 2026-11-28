@@ -112,6 +112,9 @@ const articleJsonLd = {
         {publication.manuscriptUrl && (
           <a href={publication.manuscriptUrl} target="_blank" rel="noopener">Manuscrito</a>
         )}
+        {publication.pdfUrl && (
+          <a href={publication.pdfUrl} download>Descargar PDF</a>
+        )}
         {publication.codeUrl && (
           <a href={publication.codeUrl} target="_blank" rel="noopener">Código en GitHub ↗</a>
         )}
