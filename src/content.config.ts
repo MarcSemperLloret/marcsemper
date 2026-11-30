@@ -29,6 +29,8 @@ const units = defineCollection({
     order: z.number(),
     lang: z.enum(["es", "en"]).default("es"),
     summary: z.string(),
+    /** Hide the introductory cross-link when lessons already contain the full context. */
+    showUnitIntro: z.boolean().default(true),
     duration: z.string().optional(),
     modality: z.string().optional(),
     deliverable: z.string().optional(),

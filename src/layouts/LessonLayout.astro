@@ -138,7 +138,7 @@ const jsonLd = {
       )}
 
       <div class="session-content">
-        {data.role === "lesson" && index === 0 && unit.entry.data.summary && (
+        {data.role === "lesson" && index === 0 && unit.entry.data.showUnitIntro && unit.entry.data.summary && (
           <aside class="lesson-context">
             <p><strong>{t.context}:</strong> {unit.entry.data.summary}</p>
             <a href={backPath}>{t.unitIntro}</a>

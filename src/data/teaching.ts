@@ -187,8 +187,8 @@ export const teachingCourses: TeachingCourse[] = [
     status: "current",
     summary: "Self-paced AI training for teachers, starting with NumPy, pandas and Google Colab.",
     summaryEs: "Formación asíncrona en inteligencia artificial para docentes, empezando por NumPy, pandas y Google Colab.",
-    overview: "Self-contained reading material for teachers with no prior Python experience, with worked educational examples, diagrams and explained results. Google Colab is optional for reproducing the examples. Further material will be added progressively.",
-    overviewEs: "Material de lectura autónoma para docentes sin experiencia previa en Python, con ejemplos educativos resueltos, diagramas y resultados explicados. Google Colab permite reproducir opcionalmente los ejemplos. El resto del material se incorporará progresivamente.",
+    overview: "Data representation and analysis in education: numerical arrays, labelled tables, missing values and descriptive summaries. The first unit introduces NumPy and pandas using Google Colab.",
+    overviewEs: "Representación y análisis de datos en el ámbito educativo: arrays numéricos, tablas etiquetadas, valores ausentes y resúmenes descriptivos. La primera unidad introduce NumPy y pandas mediante Google Colab.",
     topics: ["NumPy", "pandas", "Google Colab"],
     topicsEs: ["NumPy", "pandas", "Google Colab"],
     resources: [],
@@ -196,10 +196,10 @@ export const teachingCourses: TeachingCourse[] = [
       {
         id: "ud-01",
         number: "01",
-        title: "NumPy and pandas from scratch for teachers",
-        titleEs: "NumPy y pandas desde cero para docentes",
-        description: "Self-paced reading with educational examples, visual explanations and every result included. No prior Python experience required.",
-        descriptionEs: "Lectura autónoma con ejemplos educativos, explicaciones visuales y todos los resultados incluidos. Sin conocimientos previos de Python.",
+        title: "NumPy and pandas fundamentals",
+        titleEs: "Fundamentos de NumPy y pandas",
+        description: "Numerical arrays and labelled tables: selection, transformation, missing values and educational data summaries.",
+        descriptionEs: "Arrays numéricos y tablas etiquetadas: selección, transformación, valores ausentes y resúmenes de datos educativos.",
         resources: [
           {
             label: "Session 1 notebook · open in Google Colab",
